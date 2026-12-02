@@ -1,4 +1,4 @@
-# Bank Marketing — 手写高斯朴素贝叶斯分类
+# Bank Marketing — 高斯朴素贝叶斯分类
 
 `bank_marketing_a.py` 是可单独运行、也可供 B/C 同学导入的 Python 模块。默认读取 UCI 原版完整数据 `bank-full.csv`（45,211 条），以认购定期存款 `y=yes` 为正类。
 
