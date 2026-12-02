@@ -34,7 +34,7 @@ python bank_marketing_a.py "bank+marketing.zip" --out results_a
 
 NumPy 用于数组、随机打乱、排序和基础数学运算；Matplotlib 负责画图。项目代码不依赖 scikit-learn。高斯 NB 在每个类内方差上加一个小正数，默认是训练集最大列方差的 0.01 倍，用来平滑稀有独热列。类别字段的原始 `unknown` 保留；验证或测试出现训练集未见类别时，该字段独热列全为 0。`pdays=-1` 保留为数据定义的“此前未联系”标记。
 
-## 和 B/C 同学共用数据切分
+## 和 B/C/D 同学共用数据切分
 
 ```python
 from bank_marketing_a import load_bank_data, stratified_split, BankPreprocessor
